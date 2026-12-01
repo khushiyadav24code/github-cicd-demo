@@ -4,3 +4,4 @@ public class App {
         System.out.println("Java application built successfully.");
     }
 }
+// CI pipeline verification
